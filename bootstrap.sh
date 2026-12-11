@@ -177,6 +177,18 @@ alias k='kubectl'
 alias cls='clear'
 ZSHRC
   ok "  .zshrc written"
+
+  # .zshenv — editor for every zsh session, interactive or not.
+  # Unquoted delimiter keeps $HOME as $HOME so one file serves Linux and macOS.
+  cat > "$HOME/.zshenv" << ZSHENV
+# Managed by bootstrap.sh — edit there, not here.
+[[ -f "\$HOME/.cargo/env" ]] && . "\$HOME/.cargo/env"
+export EDITOR="nvim"
+export VISUAL="nvim"
+ZSHENV
+
+  git config --global core.editor nvim
+  ok "  editor set to nvim (lazyvim)"
 }
 
 # ═══════════════════════════════════════════════════════════════

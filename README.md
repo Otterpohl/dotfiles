@@ -18,6 +18,10 @@ Declarative dev tool versions (rust, bun). Add tools here after `mise use -g`.
 ## Herdr (`~/.config/herdr/config.toml`)
 Terminal multiplexer. Config written by `bootstrap.sh` (theme, sidebar, toasts).
 
+## Zsh (`~/.zshrc`, `~/.zshenv`)
+Written by `bootstrap.sh` (oh-my-zsh, otterpohl theme, aliases). `.zshenv` sets the
+editor for all sessions: `nvim` (LazyVim), also set as git's core editor.
+
 ## Bootstrap Workflow
 Whenever installing a new tool or editing a dotfile during a session, update the corresponding file under `~/.config/bootstrap/`:
 - Brew packages → `Brewfile`
